@@ -1,0 +1,23 @@
+﻿<Window x:Class="roulette1234.BalanceWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Alaptőke"
+        Height="450"
+        Width="700">
+
+    <StackPanel VerticalAlignment="Center"
+                HorizontalAlignment="Center">
+
+        <TextBlock Text="Add meg az alaptőkét (max 100 000 Ft)"
+                   FontSize="18"
+                   Margin="0,0,0,10"/>
+
+        <TextBox x:Name="BalanceBox"
+                 Width="200"
+                 FontSize="16"/>
+
+        <Button Content="Tovább"
+                Margin="0,10,0,0"
+                Click="Next_Click"/>
+    </StackPanel>
+</Window>

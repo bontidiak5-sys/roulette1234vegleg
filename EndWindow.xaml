@@ -1,0 +1,31 @@
+﻿<Window x:Class="roulette1234.EndWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Játék vége"
+        Height="300"
+        Width="500"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+
+            <TextBlock x:Name="EndText"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       TextAlignment="Center"
+                       Margin="0,0,0,20"
+                       TextWrapping="Wrap"/>
+
+            <TextBlock x:Name="BalanceText"
+                       FontSize="20"
+                       TextAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <Button Content="Kilépés az alkalmazásból"
+                    Width="220"
+                    Height="40"
+                    FontSize="16"
+                    Click="Exit_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,61 @@
+﻿<Window x:Class="roulette1234.RouletteWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Roulette"
+        Height="500"
+        Width="800">
+
+    <StackPanel Margin="20">
+
+        <TextBlock x:Name="BalanceText"
+                   FontSize="18"
+                   Margin="0,0,0,10"/>
+
+        <TextBlock Text="Mire rakod a téted?"
+                   FontSize="16"/>
+
+        <ComboBox x:Name="BetTarget"
+                  Width="200"
+                  Margin="0,5,0,15"
+                  SelectionChanged="BetTarget_SelectionChanged">
+            <ComboBoxItem Content="Piros"/>
+            <ComboBoxItem Content="Fekete"/>
+            <ComboBoxItem Content="Páros"/>
+            <ComboBoxItem Content="Páratlan"/>
+            <ComboBoxItem Content="Fölött(17)"/>
+            <ComboBoxItem Content="Alatt(17)"/>
+            <ComboBoxItem Content="Szám"/>
+        </ComboBox>
+
+        <TextBox x:Name="NumberBetBox"
+                 Width="200"
+                 Margin="0,0,0,15"
+                 Visibility="Collapsed"/>
+        
+
+        <WrapPanel>
+            <Button Content="1000" Tag="1000" Click="Bet_Click" Margin="5"/>
+            <Button Content="5000" Tag="5000" Click="Bet_Click" Margin="5"/>
+            <Button Content="10000" Tag="10000" Click="Bet_Click" Margin="5"/>
+            <Button Content="25000" Tag="25000" Click="Bet_Click" Margin="5"/>
+            <Button Content="50000" Tag="50000" Click="Bet_Click" Margin="5"/>
+        </WrapPanel>
+
+        <Button Content="PÖRGETÉS"
+                Height="40"
+                Margin="0,10,0,0"
+                Click="Spin_Click"/>
+        <Button Content="Kilépés"
+        Width="120"
+        Height="35"
+        HorizontalAlignment="Right"
+        VerticalAlignment="Bottom"
+        Margin="0,0,20,20"
+        Click="ExitGame_Click"/>
+
+
+        <TextBlock x:Name="ResultText"
+                   FontSize="16"
+                   Margin="0,10,0,0"/>
+    </StackPanel>
+</Window>
